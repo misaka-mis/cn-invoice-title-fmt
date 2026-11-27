@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://misaka-mis.github.io/cn-invoice-title-fmt/sitemap.xml

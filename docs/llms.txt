@@ -1,0 +1,6 @@
+# CN Invoice Title & RMB Uppercase Formatter
+> Free client-side Chinese RMB uppercase converter & 18-digit tax ID validator.
+- Live App: https://misaka-mis.github.io/cn-invoice-title-fmt/
+- Repo: https://github.com/misaka-mis/cn-invoice-title-fmt
+- Portal: https://misaka-mis.github.io/
+- Support: https://afdian.com/a/dismuse
